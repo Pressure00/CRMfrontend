@@ -9,7 +9,6 @@ import {
     FolderOpen,
     Users,
     Briefcase,
-    UserCheck,
     BellRing,
     Settings,
     LogOut,
@@ -40,10 +39,10 @@ const navigations: NavItem[] = [
     { name: 'Tasks', href: '/tasks', icon: CheckSquare, roles: ['director', 'senior', 'declarant', 'certification'] },
     { name: 'Documents', href: '/documents', icon: FolderOpen, roles: ['director', 'senior', 'declarant', 'certification'] },
     { name: 'Clients', href: '/clients', icon: Users, roles: ['director', 'senior', 'declarant', 'certification'] },
-    { name: 'Partners', href: '/partners', icon: Briefcase, roles: ['director', 'senior', 'declarant', 'certification'] },
+    { name: 'Partners', href: '/partners', icon: Briefcase, roles: ['admin', 'director', 'senior', 'declarant', 'certification'] },
+    { name: 'Employees', href: '/employees', icon: Users, roles: ['admin', 'director'] },
 
     // Directors and Seniors only
-    { name: 'My Employees', href: '/employees', icon: UserCheck, roles: ['director', 'senior'] },
     { name: 'Requests', href: '/requests', icon: BellRing, roles: ['director'] },
 
     // Settings
