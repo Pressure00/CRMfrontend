@@ -1,0 +1,7 @@
+{
+  "appName": "Tribute CRM",
+  "logoUrl": "/vite.svg",
+  "theme": {
+    "primaryColor": "#3b82f6"
+  }
+}
